@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101710">
+  <meta name="description" content="New Jersey State Roleplay — ER:LC community and staff portal.">
+  <title>New Jersey State Roleplay</title>
+  <style>
+    :root{color-scheme:dark;--bg:#101710;--panel:#182018;--line:rgba(204,231,201,.15);--muted:#aab6a7;--white:#f4f8f1;--green:#72bf6a;--green-dark:#276221}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.home-glow{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse 62% 55% at 55% 20%,rgba(70,146,60,.18),transparent 72%)}
+    header{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:0 max(24px,calc((100vw - 1240px)/2));position:sticky;top:0;z-index:5;background:rgba(16,23,16,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(204,231,201,.09)}.brand{display:flex;align-items:center;gap:12px;font-weight:820;letter-spacing:-.03em}.brand img{width:52px;height:52px;object-fit:cover;border-radius:8px}.brand small{display:block;color:var(--muted);font-size:10px;font-weight:650;letter-spacing:.12em;text-transform:uppercase;margin-top:4px}nav{display:flex;align-items:center;gap:28px}nav a{font-size:13px;font-weight:650;color:#a8b0a8}nav a:hover,nav a.active{color:white}.hero{min-height:calc(100vh - 82px);display:grid;place-items:center;text-align:center;padding:70px 24px 96px;position:relative}.hero-inner{max-width:900px;position:relative;z-index:1}.eyebrow{color:#8bca84;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.hero-logo{width:108px;height:108px;object-fit:cover;border-radius:16px;margin:0 auto 24px;box-shadow:0 12px 46px rgba(0,0,0,.3)}h1{font-size:clamp(48px,8vw,96px);line-height:.98;letter-spacing:-.075em;margin:20px 0 22px;font-weight:850}.intro{font-size:clamp(16px,2vw,20px);line-height:1.7;color:var(--muted);max-width:700px;margin:0 auto}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 20px;border-radius:6px;font-size:14px;font-weight:750;transition:transform .18s,background .18s}.btn:hover{transform:translateY(-2px)}.primary{background:#acd8a7;color:#122011}.secondary{border:1px solid #52a447;color:#fff}.section{max-width:1150px;margin:0 auto;padding:70px 24px}.section h2{font-size:clamp(30px,4vw,42px);letter-spacing:-.06em;margin:0 0 10px}.section p{color:var(--muted);line-height:1.7}.cards{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:26px}.card{padding:26px 22px;border-right:1px solid var(--line)}.card:last-child{border-right:0}.card b{font-size:17px}.card p{font-size:13px;margin:11px 0 0}footer{max-width:1150px;margin:0 auto;padding:24px;border-top:1px solid var(--line);color:#879387;font-size:12px;display:flex;justify-content:space-between;gap:20px}
+    @media(max-width:700px){header{height:auto;min-height:76px;padding:12px 15px;align-items:flex-start;flex-direction:column;gap:10px}nav{gap:17px;flex-wrap:wrap}nav a{font-size:12px}.brand img{width:42px;height:42px}.hero{min-height:calc(100svh - 115px);padding-top:52px}.cards{grid-template-columns:1fr}.card{border-right:0;border-bottom:1px solid var(--line)}.card:last-child{border-bottom:0}footer{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <div class="home-glow" aria-hidden="true"></div>
+  <header>
+    <a class="brand" href="/" aria-label="New Jersey State Roleplay home"><img src="/assets/logo.png" alt="New Jersey State Roleplay logo"><span>New Jersey State Roleplay<small>ER:LC community</small></span></a>
+    <nav aria-label="Main navigation"><a class="active" href="/">Home</a><a href="#community">Community</a><a href="https://discord.gg/cGR5G7tyy" target="_blank" rel="noopener noreferrer">Join the discord</a><a href="/auth/discord?returnTo=%2Fstaff-portal" target="_blank" rel="noopener noreferrer">Sign in with Discord</a><a href="/staff-portal" target="_blank" rel="noopener noreferrer">Staff portal ↗</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-inner"><img class="hero-logo" src="/assets/logo.png" alt="NJ roleplay logo"><div class="eyebrow">A community built for roleplay</div><h1>New Jersey State<br>Roleplay</h1><p class="intro">A welcoming ER:LC community with an active staff team, organised departments, and a better roleplay experience together.</p><div class="actions"><a class="btn primary" href="https://discord.gg/cGR5G7tyy" target="_blank" rel="noopener noreferrer">Join the discord <span aria-hidden="true">→</span></a><a class="btn secondary" href="/staff-portal" target="_blank" rel="noopener noreferrer">Open staff portal <span aria-hidden="true">↗</span></a></div></div>
+    </section>
+    <section class="section" id="community"><h2>Find your place in New Jersey</h2><p>Get involved, meet the community, and start your next story in Liberty County.</p><div class="cards"><article class="card"><b>Community</b><p>Meet other players and catch the latest updates from the server.</p></article><article class="card"><b>Departments</b><p>Work with a team and build your ER:LC roleplay experience.</p></article><article class="card"><b>Staff portal</b><p>Staff can review shifts, training, applications, reports, and team activity.</p></article></div></section>
+  </main>
+  <footer><span>New Jersey State Roleplay</span><span>Emergency Response: Liberty County</span></footer>
+</body>
+</html>

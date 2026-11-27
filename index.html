@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#276221">
+  <meta name="description" content="An experience built by our leadership team for our community. Well-maintained staff team bringing you the best roleplay as possible.">
+  <title>New Jersey State Roleplay</title>
+  <style>
+    :root{color-scheme:dark;--bg:#101710;--panel:#182018;--line:rgba(204,231,201,.15);--muted:#aab6a7;--white:#f4f8f1;--yellow:#72bf6a;--orange:#52a447;--red:#276221}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}
+    .top-glow{position:absolute;inset:0 0 auto;height:700px;pointer-events:none;background:radial-gradient(ellipse 54% 48% at 50% 36%,rgba(70,146,60,.17),transparent 72%)}
+    header{height:78px;display:flex;align-items:center;justify-content:center;padding:0 24px;position:sticky;top:0;z-index:5;background:rgba(16,23,16,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(204,231,201,.09)}
+    .nav-signin{white-space:nowrap}nav{display:flex;align-items:center;gap:34px;padding:10px 13px 10px 22px;border:1px solid var(--line);border-radius:999px;background:rgba(6,11,12,.78);box-shadow:0 8px 40px rgba(0,0,0,.16)}nav a{font-size:14px;font-weight:650;color:#a8b0b4;transition:color .2s}nav a:hover,nav a.active{color:white}.nav-brand{font-size:14px;font-weight:850;color:white;letter-spacing:-.03em;margin-right:7px}
+    .hero{min-height:calc(100vh - 78px);display:grid;place-items:center;text-align:center;padding:75px 24px 100px;position:relative}.hero-inner{max-width:1020px;position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:0;border-radius:0;padding:0 0 9px;color:#8bca84;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;border-bottom:2px solid #52a447}.pulse{display:none}
+    h1{font-size:clamp(48px,8vw,100px);line-height:.99;letter-spacing:-.075em;margin:27px 0 24px;font-weight:850}.intro{font-size:clamp(16px,2vw,20px);line-height:1.75;color:var(--muted);max-width:690px;margin:0 auto}.color-type{display:none}
+    .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:15px 22px;border-radius:5px;font-size:14px;font-weight:750;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px)}.primary{background:#acd8a7;color:#122011}.secondary{background:transparent;border:1px solid #52a447;color:white}.arrow{font-size:17px}.scroll-cue{position:absolute;bottom:31px;left:50%;transform:translateX(-50%);color:#72bf6a;font-size:22px}
+    section.content{max-width:1180px;margin:0 auto;padding:70px 24px 100px}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:25px}.section-heading h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.055em;margin:0 0 8px}.section-heading p{color:var(--muted);margin:0;line-height:1.6}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.card{min-height:220px;padding:25px;border:0;border-right:1px solid var(--line);background:transparent;border-radius:0;display:flex;flex-direction:column;align-items:flex-start}.card:last-child{border-right:0}.icon{width:36px;height:36px;border:1px solid rgba(114,191,106,.45);border-radius:3px;display:grid;place-items:center;color:#72bf6a;background:transparent;font-size:17px}.card:nth-child(2) .icon{color:#52a447;border-color:rgba(82,164,71,.5)}.card:nth-child(3) .icon{color:#8bca84;border-color:rgba(139,202,132,.5)}.card h3{font-size:19px;letter-spacing:-.03em;margin:20px 0 8px}.card p{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 20px}.card a{margin-top:auto;font-size:13px;font-weight:750;color:#8bca84}.card:nth-child(2) a{color:#72bf6a}.card:nth-child(3) a{color:#acd8a7}.card a span{margin-left:6px}.stats{margin-top:90px;padding:34px 0;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;background:transparent;display:flex;align-items:center;justify-content:space-between;gap:30px}.stats h2{font-size:28px;letter-spacing:-.05em;margin:0 0 9px}.stats p{max-width:600px;color:var(--muted);line-height:1.7;margin:0}.stats-actions{display:flex;gap:11px;flex-wrap:wrap;flex-shrink:0}
+    footer{max-width:1180px;margin:0 auto;padding:30px 24px 55px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:35px}.footer-brand strong{font-size:16px;letter-spacing:-.03em}.footer-brand p{font-size:13px;color:var(--muted);margin-top:10px}.footer-links{display:flex;gap:70px}.footer-links div{display:grid;align-content:start;gap:14px}.footer-links b{font-size:12px;margin-bottom:3px}.footer-links a{font-size:13px;color:var(--muted)}.footer-links a:hover{color:white}
+    @media(max-width:760px){header{justify-content:flex-start}nav{gap:15px;padding-left:15px}nav a{font-size:12px}.nav-brand{font-size:12px;margin-right:0}.hero{min-height:calc(100svh - 76px);padding-top:55px}.cards{grid-template-columns:1fr}.card{min-height:195px}.section-heading{display:block}.stats{align-items:flex-start;flex-direction:column;padding:27px}.footer-links{gap:24px}footer{flex-direction:column}.footer-brand p{margin-bottom:4px}}
+    @media(max-width:460px){header{height:74px;padding:0 10px;justify-content:flex-start}nav{gap:11px}.nav-brand{max-width:90px;line-height:1.1}.nav-hide{display:none}.hero{padding-inline:18px}.color-type{gap:12px;font-size:10px}.color-type span+span:before{margin-right:12px}.btn{padding:14px 16px;font-size:13px}.footer-links{display:grid;grid-template-columns:1fr 1fr;gap:24px 45px}}
+    .appeal-wrap{max-width:1180px;margin:0 auto;padding:24px 24px 85px;scroll-margin-top:95px}.appeal-shell{display:grid;grid-template-columns:205px minmax(0,1fr);background:#17191d;border:1px solid #30343d;border-radius:10px;overflow:hidden;box-shadow:0 20px 70px rgba(0,0,0,.23)}.appeal-side{background:#131519;border-right:1px solid #2a2d35;padding:22px 14px;display:flex;flex-direction:column}.appeal-brand{font-weight:800;font-size:15px;padding:0 10px 23px;border-bottom:1px solid #292c33}.appeal-side-label{font-size:10px;color:#818792;text-transform:uppercase;letter-spacing:.12em;margin:22px 10px 9px}.appeal-side a{padding:10px;border-radius:5px;color:#a8adb6;font-size:13px}.appeal-side a.selected{background:#1d2b20;color:#8bca84}.appeal-side .side-help{margin-top:auto;color:#9298a1;font-size:12px;line-height:1.6;padding:10px}.appeal-main{padding:28px 30px}.appeal-main h2{font-size:26px;letter-spacing:-.04em;margin:0 0 6px}.appeal-lead{color:#9da3ad;margin:0 0 24px;font-size:13px;line-height:1.6}.appeal-section-title{font-size:14px;color:#dfe3e7;padding-bottom:11px;border-bottom:1px solid #30343d;margin:22px 0 15px}.appeal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.appeal-field{display:flex;flex-direction:column;gap:7px}.appeal-field.full{grid-column:1/-1}.appeal-field label{font-size:12px;color:#bfc4cc;font-weight:650}.appeal-field input,.appeal-field textarea{width:100%;border:1px solid #363b45;border-radius:5px;background:#1d2026;color:#f2f4f6;padding:11px 12px;font:inherit;font-size:13px;outline:none}.appeal-field input:focus,.appeal-field textarea:focus{border-color:#52a447;box-shadow:0 0 0 2px rgba(82,164,71,.16)}.appeal-field textarea{min-height:88px;resize:vertical}.appeal-field input::placeholder,.appeal-field textarea::placeholder{color:#707681}.appeal-foot{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:20px;padding-top:17px;border-top:1px solid #30343d}.appeal-note{font-size:11px;color:#8f96a0;line-height:1.5}.appeal-submit{border:0;background:#3b8132;color:#f5f8f3;padding:12px 17px;border-radius:5px;font-weight:750;cursor:pointer}.appeal-submit:hover{background:#46923c}.appeal-status{font-size:12px;color:#acd8a7;margin:12px 0 0;min-height:18px}
+    @media(max-width:720px){.appeal-shell{grid-template-columns:1fr}.appeal-side{border-right:0;border-bottom:1px solid #2a2d35;padding:13px;display:flex;flex-direction:row;align-items:center;gap:7px}.appeal-brand{border:0;padding:0 8px}.appeal-side-label,.appeal-side .side-help{display:none}.appeal-side a{padding:8px}.appeal-main{padding:24px 18px}.appeal-wrap{padding-inline:14px}}
+    @media(max-width:460px){.appeal-grid{grid-template-columns:1fr}.appeal-field.full{grid-column:auto}.appeal-side a{font-size:11px;padding:8px 6px}.appeal-brand{font-size:12px}.appeal-foot{align-items:flex-start;flex-direction:column}}
+    .support-wrap{max-width:1180px;margin:0 auto;padding:24px 24px 85px;scroll-margin-top:95px}.support-banner{min-height:130px;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 50% 120%,rgba(172,216,167,.18),transparent 46%),linear-gradient(110deg,#276221,#3b8132 55%,#46923c);border-radius:0 0 12px 12px;margin-bottom:65px}.support-banner h2{font-size:28px;margin:0 0 10px}.support-crumb{font-size:12px;color:#d5e8d1}.support-card{max-width:820px;margin:0 auto;padding:20px 14px 16px;border:1px solid #30343d;border-radius:5px;background:#191b22;box-shadow:0 18px 50px rgba(0,0,0,.22)}.support-card-head{display:flex;align-items:center;justify-content:space-between;padding:0 0 13px;border-bottom:1px solid #30343d;margin-bottom:15px}.support-card-head h3{font-size:14px;margin:0}.ticket-button{border:0;border-radius:4px;padding:8px 11px;background:#3b8132;color:white;font-size:11px;font-weight:700;cursor:pointer}.ticket-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.ticket-field{display:flex;flex-direction:column;gap:6px}.ticket-field.full{grid-column:1/-1}.ticket-field label{font-size:11px;color:#c3c7cf}.ticket-field label span{color:#e46d66}.ticket-field input,.ticket-field select,.ticket-field textarea{width:100%;border:1px solid #2d303a;border-radius:5px;background:#191b22;color:#f3f4f6;padding:9px 10px;font:inherit;font-size:12px;outline:none}.ticket-field input:focus,.ticket-field select:focus,.ticket-field textarea:focus{border-color:#72bf6a}.ticket-field textarea{height:92px;resize:vertical}.ticket-field input[type=file]{padding:7px}.ticket-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px}.ticket-hint{font-size:10px;color:#8bca84}.ticket-submit{border:0;border-radius:5px;background:#46923c;color:white;padding:10px 20px;min-width:160px;font-weight:700;cursor:pointer}.ticket-submit:hover{background:#52a447}.ticket-status{min-height:17px;color:#acd8a7;font-size:11px;margin:10px 0 0}.ticket-history{display:none;margin-top:14px;padding:14px;border:1px solid #30343d;border-radius:5px;background:#17191d;color:#aab0b8;font-size:12px}.ticket-history.visible{display:block}
+    @media(max-width:720px){.support-wrap{padding:18px 14px 65px}.support-banner{margin-bottom:35px}.support-card{padding:17px 12px}}
+    @media(max-width:460px){.ticket-grid{grid-template-columns:1fr}.ticket-field.full{grid-column:auto}.ticket-actions{align-items:stretch;flex-direction:column}.ticket-submit{width:100%}}
+    .portal-wrap{max-width:1500px;margin:18px auto 55px;padding:0 18px;scroll-margin-top:90px;color:#eef2f7}.portal-shell{min-height:720px;display:grid;grid-template-columns:270px minmax(0,1fr);border:1px solid #29313a;border-radius:12px;overflow:hidden;background:#111518;box-shadow:0 22px 60px rgba(0,0,0,.3)}.portal-sidebar{padding:24px 15px;background:#0b1013;border-right:1px solid #29313a;display:flex;flex-direction:column}.portal-brand{font-size:15px;font-weight:800;line-height:1.35;padding:4px 11px 21px;border-bottom:1px solid #29313a}.portal-brand small{display:block;margin-top:5px;color:#8c98a2;font-size:12px;font-weight:550}.portal-label{margin:22px 11px 8px;color:#77838e;font-size:10px;text-transform:uppercase;letter-spacing:.14em}.portal-nav{display:grid;gap:5px}.portal-nav button{width:100%;border:0;border-radius:7px;padding:12px 11px;text-align:left;background:transparent;color:#a9b4bd;font:inherit;font-size:13px;font-weight:650;cursor:pointer}.portal-nav button:hover,.portal-nav button.active{background:#20282e;color:#f5f8fa}.portal-nav button.active{box-shadow:inset 3px 0 #72bf6a}.portal-side-bottom{margin-top:auto;display:grid;gap:8px}.portal-role-chip{padding:9px 11px;border:1px solid #29313a;border-radius:7px;color:#aab7c0;font-size:11px;line-height:1.55}.portal-main{min-width:0;padding:28px 32px;background:radial-gradient(ellipse at 60% -10%,rgba(87,122,60,.15),transparent 48%),#101518}.portal-topline{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:29px;color:#98a4ae;font-size:13px}.portal-topline strong{color:#f2f5f7;font-size:18px}.portal-user{display:flex;align-items:center;gap:10px;color:#b5c0c8}.portal-avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#2d6332;color:white;font-weight:800}.portal-greeting{margin:0 0 5px;color:#9ba6af;font-size:13px}.portal-heading{margin:0 0 8px;font-size:32px;letter-spacing:-.05em}.portal-lead{margin:0 0 25px;color:#a5b0b8;font-size:13px;line-height:1.6}.portal-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin-bottom:17px}.portal-stat,.portal-card{border:1px solid #29333a;border-radius:9px;background:#151b1f}.portal-stat{padding:17px}.portal-stat span{display:block;color:#8f9ba5;font-size:11px}.portal-stat strong{display:block;margin-top:8px;font-size:24px;letter-spacing:-.04em}.portal-columns{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(250px,1fr);gap:15px}.portal-card{padding:18px}.portal-card h3{margin:0 0 14px;font-size:15px}.portal-list{display:grid;gap:0}.portal-list-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-top:1px solid #273138;font-size:12px}.portal-list-row:first-child{border-top:0}.portal-list-row span{color:#99a5ae}.portal-pill{display:inline-block;padding:4px 8px;border-radius:999px;background:#1c3527;color:#8bd096;font-size:10px}.portal-empty{padding:15px 0;color:#8f9ba4;font-size:12px}.portal-panel[hidden]{display:none}.portal-alert{margin:0 0 20px;padding:13px 15px;border:1px solid #705d34;border-radius:7px;background:#282319;color:#ebd39a;font-size:13px;line-height:1.5}.portal-alert a{color:#b8e0ad;text-decoration:underline}.portal-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;max-width:800px}.portal-form .full{grid-column:1/-1}.portal-form label{display:grid;gap:6px;color:#b8c2c9;font-size:12px;font-weight:650}.portal-form input,.portal-form select,.portal-form textarea{width:100%;padding:11px 12px;border:1px solid #344048;border-radius:6px;background:#0f1417;color:#f2f5f6;font:inherit;font-size:13px}.portal-form textarea{min-height:90px;resize:vertical}.portal-action{justify-self:start;border:1px solid #4f9850;border-radius:6px;padding:10px 15px;background:#276221;color:white;font-weight:750;cursor:pointer}.portal-action:hover{background:#337a2d}.portal-status{min-height:18px;margin:0;color:#acd8a7;font-size:12px}.portal-note{margin:15px 0 0;padding:12px;border:1px solid #343c42;border-radius:6px;color:#9aa5ad;font-size:11px;line-height:1.55}.portal-draft{margin-top:13px;padding:12px;border:1px solid #303b42;border-radius:7px;background:#11171a;color:#acb7bf;font-size:12px}.portal-back{border:1px solid #334047;border-radius:6px;padding:8px 10px;background:transparent;color:#c5ced4;font-weight:650;cursor:pointer}.staff-portal-trigger{color:#b7dfb1!important}
+    @media(max-width:900px){.portal-shell{grid-template-columns:215px minmax(0,1fr)}.portal-main{padding:24px 20px}.portal-columns{grid-template-columns:1fr}}
+    @media(max-width:650px){.portal-wrap{padding:0 10px}.portal-shell{grid-template-columns:1fr}.portal-sidebar{padding:13px;border-right:0;border-bottom:1px solid #29313a}.portal-brand{padding:4px 8px 12px}.portal-label{display:none}.portal-nav{display:flex;overflow:auto;padding-top:10px}.portal-nav button{white-space:nowrap;width:auto;padding:9px}.portal-nav button.active{box-shadow:inset 0 -2px #72bf6a}.portal-main{padding:20px 14px}.portal-stats{grid-template-columns:1fr 1fr}.portal-topline{align-items:flex-start;flex-direction:column}.portal-form{grid-template-columns:1fr}.portal-form .full{grid-column:auto}.staff-portal-trigger{display:inline-block;font-size:11px}}
+    .hero-mark{display:block;width:clamp(140px,20vw,215px);height:auto;margin:24px auto 12px;filter:drop-shadow(0 12px 32px rgba(0,0,0,.36))}.logo-sprite-source{position:absolute;width:1px;height:1px;left:-10000px;opacity:0;pointer-events:none}.hero h1{font-weight:900;margin:8px 0 3px}.hero-subtitle{margin:0 0 19px;color:#a7b6a6;font-size:11px;font-weight:750;letter-spacing:.2em;text-transform:uppercase}.music-dock{position:fixed;right:18px;bottom:16px;z-index:30;width:min(340px,calc(100vw - 28px));color:#eef4ed;font-family:inherit}.music-dock summary{list-style:none;display:flex;justify-content:center;align-items:center;gap:9px;margin-left:auto;width:max-content;padding:10px 15px;border:1px solid rgba(172,216,167,.38);border-radius:999px;background:#101710f2;box-shadow:0 10px 30px #0008;color:#acd8a7;font-size:12px;font-weight:750;cursor:pointer}.music-dock summary::-webkit-details-marker{display:none}.music-content{margin-top:8px;padding:12px;border:1px solid rgba(172,216,167,.25);border-radius:10px;background:#101710f5;box-shadow:0 14px 42px #0009}.music-content label{display:block;margin-bottom:8px;color:#bac7b8;font-size:11px}.music-content select{width:100%;padding:9px;border:1px solid #364337;border-radius:6px;background:#192118;color:#f5f8f2;font:inherit;font-size:12px}.music-controls{display:flex;gap:8px;margin-bottom:9px}.music-controls button{flex:1;padding:8px;border:1px solid #50634d;border-radius:5px;background:#202b1f;color:#f3f7f0;font:inherit;font-size:12px;font-weight:700}.music-controls button:hover{background:#2b3b29}.music-controls button:first-child{background:#acd8a7;color:#122011;border-color:#acd8a7}.music-status{min-height:16px;margin:5px 0 0;color:#aab6a7;font-size:10px}.music-frame{width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:6px;background:#090d09}.music-frame iframe{width:100%;height:100%;border:0}@media(max-width:650px){.music-dock{right:10px;bottom:10px;width:min(310px,calc(100vw - 20px))}.hero{padding-top:55px}.hero-mark{width:clamp(125px,38vw,180px)}}
+  </style>
+</head>
+<body>
+  <div class="top-glow" aria-hidden="true"></div>
+  <header>
+    <nav aria-label="Main navigation">
+      <a class="nav-brand" href="#home">New Jersey State Roleplay</a>
+      <a class="active" href="#home">Home</a>
+      <a class="nav-hide" href="#community">Community</a>
+      <a class="nav-hide" href="#players">Players</a>
+      <a class="staff-portal-trigger" href="/staff-portal" target="_blank" rel="noopener noreferrer">Staff portal</a>
+      <a class="support-trigger" href="#support">Support</a>
+      <a class="nav-signin" href="/auth/discord" aria-label="Sign in with Discord">Sign in with Discord</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="eyebrow"><span class="pulse"></span> A community built for roleplay</div>
+        <canvas class="hero-mark" id="nj-logo-animation" width="512" height="512" role="img" aria-label="New Jersey roleplay logo animation"></canvas>
+        <h1><strong>New Jersey</strong></h1>
+        <div class="hero-subtitle">State Roleplay</div>
+        <p class="intro">An experience built by our leadership team for our community. Well-maintained staff team bringing you the best roleplay as possible.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://discord.gg/cGR5G7tyy" target="_blank" rel="noopener noreferrer">Join the discord <span class="arrow">→</span></a>
+          <a class="btn secondary" href="#players">Quick-Join <span class="arrow">↗</span></a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#community" aria-label="Scroll to community">⌄</a>
+    </section>
+    <section class="content" id="community">
+      <div class="section-heading"><div><h2>Find your place in New Jersey</h2><p>Get involved, meet the community, and start your next story.</p></div></div>
+      <div class="cards">
+        <article class="card"><div class="icon">✦</div><h3>Join the community</h3><p>Meet fellow players, get the latest news, and find your next roleplay opportunity.</p></article>
+        <article class="card"><div class="icon">＋</div><h3>Apply for staff</h3><p>Help keep our in-game community welcoming, active, and well maintained.</p><a href="#">Open application <span>→</span></a></article>
+        <article class="card"><div class="icon">◇</div><h3>Find your department</h3><p>Get to know the teams, meet other players, and find your place in New Jersey roleplay.</p></article>
+      </div>
+      <div class="stats" id="players"><div><h2>Your stats, your record</h2><p>Sign in to see your time in-game, team stats, and moderation record. Your player history in one place.</p></div><div class="stats-actions"><a class="btn primary" href="#">Sign in</a><a class="btn secondary" href="#community">Join the community</a></div></div>
+    </section>
+    <section class="support-wrap" id="support" aria-labelledby="support-title" hidden>
+      <div class="support-banner"><div><h2 id="support-title">Open Ticket</h2><div class="support-crumb">⌂ Home &nbsp;/&nbsp; Open Ticket</div></div></div>
+      <div class="support-signin" id="support-signin" hidden>
+        <h3>Sign in required</h3>
+        <p>Sign in with Discord to view and submit support tickets.</p>
+        <a class="btn primary" href="/auth/discord?returnTo=%2F">Sign in with Discord</a>
+      </div>
+      <div class="support-card" id="ticket-area" hidden>
+        <div class="support-card-head"><h3>Open Ticket</h3><button class="ticket-button" id="my-tickets" type="button">▤ My Tickets</button></div>
+        <form id="support-form">
+          <div class="ticket-grid">
+            <div class="ticket-field"><label for="ticket-subject">Subject <span>*</span></label><input id="ticket-subject" name="subject" required></div>
+            <div class="ticket-field"><label for="ticket-priority">Priority <span>*</span></label><select id="ticket-priority" name="priority" required><option>High</option><option>Normal</option><option>Low</option></select></div>
+            <div class="ticket-field full"><label for="ticket-message">Message <span>*</span></label><textarea id="ticket-message" name="message" required></textarea></div>
+            <div class="ticket-field full"><label for="ticket-files">Add attachment</label><input id="ticket-files" name="attachments" type="file" multiple accept=".jpg,.jpeg,.png,.pdf,.doc,.docx"></div>
+          </div>
+          <div class="ticket-actions"><div class="ticket-hint">Up to 5 attachments · JPG, JPEG, PNG, PDF, DOC, DOCX</div><button class="ticket-submit" type="submit">➤ Submit</button></div>
+          <p class="ticket-status" id="ticket-status" role="status"></p>
+        </form>
+        <div class="ticket-history" id="ticket-history">Your ticket history will appear here when support tickets are connected.</div>
+      </div>
+    </section>
+    <section class="appeal-wrap" id="ban-appeal" aria-labelledby="appeal-title" hidden>
+      <div class="appeal-shell">
+        <aside class="appeal-side" aria-label="Appeal form navigation">
+          <div class="appeal-brand">NJ State RP</div>
+          <div class="appeal-side-label">Player support</div>
+          <a href="#community">Overview</a>
+          <a class="selected" href="#ban-appeal">Ban appeal</a>
+          <div class="side-help">Provide accurate details so our moderation team can review your appeal.</div>
+        </aside>
+        <div class="appeal-main">
+          <h2 id="appeal-title">Ban appeal</h2>
+          <p class="appeal-lead">Complete each section with as much detail as you can. Fields marked with * are required.</p>
+          <form id="appeal-form">
+            <h3 class="appeal-section-title">Applicant information</h3>
+            <div class="appeal-grid">
+              <div class="appeal-field"><label for="roblox-name">1. Roblox username *</label><input id="roblox-name" name="roblox_username" required placeholder="Your Roblox username"></div>
+              <div class="appeal-field"><label for="roblox-id">2. Roblox User ID *</label><input id="roblox-id" name="roblox_user_id" required inputmode="numeric" placeholder="Your Roblox User ID"></div>
+              <div class="appeal-field"><label for="erlc-name">3. ERLC username *</label><input id="erlc-name" name="erlc_username" required placeholder="Your ERLC username"></div>
+              <div class="appeal-field"><label for="discord-name">4. Discord username *</label><input id="discord-name" name="discord_username" required placeholder="Your Discord username"></div>
+              <div class="appeal-field"><label for="ban-date">5. Ban date *</label><input id="ban-date" name="ban_date" type="date" required></div>
+              <div class="appeal-field"><label for="ban-admin">7. Admin who issued the ban</label><input id="ban-admin" name="ban_admin" placeholder="If known"></div>
+              <div class="appeal-field full"><label for="ban-reason">6. Ban reason *</label><textarea id="ban-reason" name="ban_reason" required placeholder="What reason was given for the ban?"></textarea></div>
+            </div>
+            <h3 class="appeal-section-title">Appeal questions</h3>
+            <div class="appeal-grid">
+              <div class="appeal-field full"><label for="appeal-why">8. Why do you believe your ban should be appealed? *</label><textarea id="appeal-why" name="appeal_reason" required></textarea></div>
+              <div class="appeal-field full"><label for="what-happened">9. Explain what happened before you were banned. *</label><textarea id="what-happened" name="incident_details" required></textarea></div>
+              <div class="appeal-field full"><label for="justified">10. Do you believe the ban was justified? Why? *</label><textarea id="justified" name="ban_justified" required></textarea></div>
+              <div class="appeal-field full"><label for="previous-bans">11. Have you received any previous bans? *</label><textarea id="previous-bans" name="previous_bans" required placeholder="If yes, please explain."></textarea></div>
+              <div class="appeal-field full"><label for="appeal-again">12. Why do you believe we should appeal this? *</label><textarea id="appeal-again" name="why_appeal" required></textarea></div>
+              <div class="appeal-field full"><label for="accept-appeal">13. Why should we accept your appeal? *</label><textarea id="accept-appeal" name="why_accept" required></textarea></div>
+              <div class="appeal-field full"><label for="evidence">14. Is there any evidence you would like to provide?</label><textarea id="evidence" name="evidence" placeholder="Add links or describe any evidence."></textarea></div>
+            </div>
+            <div class="appeal-foot"><div class="appeal-note">Please be honest and respectful. Submitting an appeal does not guarantee the ban will be removed.</div><button class="appeal-submit" type="submit">Submit appeal</button></div>
+            <p class="appeal-status" id="appeal-status" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+    <section class="portal-wrap" id="staff-portal" hidden aria-label="Staff portal">
+      <div class="portal-shell">
+        <aside class="portal-sidebar">
+          <div class="portal-brand">New Jersey State Roleplay<small>Staff Portal</small></div>
+          <div class="portal-label">Staff tools</div>
+          <nav class="portal-nav" aria-label="Staff portal navigation">
+            <button class="active" type="button" data-portal-view="overview">▦ &nbsp; Overview</button>
+            <button type="button" data-portal-view="my-shifts">◷ &nbsp; My shifts</button>
+            <button type="button" data-portal-view="on-duty">◉ &nbsp; On duty</button>
+            <button type="button" data-portal-view="infractions">⚑ &nbsp; Infractions</button>
+            <button type="button" data-portal-view="promotions">↗ &nbsp; Promotions</button>
+            <button type="button" data-portal-view="manage-time" id="manage-time-nav" hidden>◴ &nbsp; Manage shift time</button>
+          </nav>
+          <div class="portal-side-bottom">
+            <div class="portal-role-chip" id="portal-role-chip">Checking Discord roles…</div>
+            <button class="portal-back" type="button" id="portal-home">← Back to home</button>
+            <form action="/auth/logout" method="post"><button class="portal-back" type="submit">Sign out</button></form>
+          </div>
+        </aside>
+        <div class="portal-main">
+          <div class="portal-topline"><div>Staff panel &nbsp;›&nbsp; <strong id="portal-crumb">Overview</strong></div><div class="portal-user"><span class="portal-avatar" id="portal-avatar">?</span><span id="portal-username">Checking access…</span></div></div>
+          <div class="portal-alert" id="portal-alert" role="status" hidden></div>
+          <section class="portal-panel" data-portal-panel="overview" hidden>
+            <p class="portal-greeting">Staff workspace</p><h2 class="portal-heading">Good to see you</h2><p class="portal-lead">Live staff shifts and team tools for New Jersey State Roleplay.</p>
+            <div class="portal-stats"><div class="portal-stat"><span>Staff on shift</span><strong id="portal-on-duty-count">—</strong></div><div class="portal-stat"><span>Your tracked shift time</span><strong id="portal-my-shift">0m</strong></div><div class="portal-stat"><span>Access level</span><strong id="portal-access-level">ODC</strong></div></div>
+            <div class="portal-columns"><div class="portal-card"><h3>On duty now</h3><div class="portal-list" id="portal-overview-shifts"></div></div><div class="portal-card"><h3>Quick actions</h3><div class="portal-list"><div class="portal-list-row"><button class="portal-back" data-open-view="infractions" type="button">Draft an infraction</button></div><div class="portal-list-row"><button class="portal-back" data-open-view="promotions" type="button">Draft a promotion</button></div><div class="portal-list-row"><span id="portal-time-access">Time management restricted</span></div></div></div></div>
+          </section>
+          <section class="portal-panel" data-portal-panel="my-shifts" hidden><p class="portal-greeting">Your work record</p><h2 class="portal-heading">My shifts</h2><p class="portal-lead">Your current status and completed shift history.</p><div class="portal-card"><h3>Current shift</h3><div class="portal-list" id="portal-my-shift-detail"></div></div><div class="portal-card" style="margin-top:16px"><h3>Recent shifts</h3><div class="portal-list" id="portal-my-shift-history"></div></div><p class="portal-note">Shift start and end controls remain in the Discord bot for now. This portal reads the bot’s shift records.</p></section>
+          <section class="portal-panel" data-portal-panel="on-duty" hidden><p class="portal-greeting">Live team status</p><h2 class="portal-heading">On duty</h2><p class="portal-lead">Current active shifts from the Discord server.</p><div class="portal-card"><div class="portal-list" id="portal-all-shifts"></div></div></section>
+          <section class="portal-panel" data-portal-panel="infractions" hidden><p class="portal-greeting">Staff action</p><h2 class="portal-heading">Infractions</h2><p class="portal-lead">Prepare an infraction record for review.</p><form class="portal-form" data-draft-form="infraction"><label>Discord user ID<input name="target" required inputmode="numeric" placeholder="User ID"></label><label>Infraction type<select name="type"><option>Warning</option><option>Strike</option><option>Removal</option><option>Other</option></select></label><label class="full">Reason<textarea name="reason" required minlength="3" placeholder="Describe the reason"></textarea></label><button class="portal-action" type="submit">Save draft only</button><p class="portal-status" role="status"></p></form><p class="portal-note">Drafts are kept in this browser only. No Discord message, embed, role change, or infraction is created or sent.</p><div id="infraction-drafts"></div></section>
+          <section class="portal-panel" data-portal-panel="promotions" hidden><p class="portal-greeting">Staff action</p><h2 class="portal-heading">Promotions</h2><p class="portal-lead">Prepare a promotion record for review.</p><form class="portal-form" data-draft-form="promotion"><label>Discord user ID<input name="target" required inputmode="numeric" placeholder="User ID"></label><label>New role name or ID<input name="role" required placeholder="Role name or role ID"></label><label class="full">Reason<textarea name="reason" required minlength="3" placeholder="Promotion reason"></textarea></label><button class="portal-action" type="submit">Save draft only</button><p class="portal-status" role="status"></p></form><p class="portal-note">Drafts are kept in this browser only. Nothing is posted to Discord and no role is changed.</p><div id="promotion-drafts"></div></section>
+          <section class="portal-panel" data-portal-panel="manage-time" hidden><p class="portal-greeting">Foundership and Management</p><h2 class="portal-heading">Manage shift time</h2><p class="portal-lead">Add or remove a staff member’s tracked shift minutes. Every change is recorded with the actor and reason.</p><form class="portal-form" id="time-adjustment-form"><label>Discord user ID<input name="targetUserId" required inputmode="numeric" placeholder="Staff member ID"></label><label>Adjustment<select name="action"><option value="add">Add time</option><option value="delete">Delete time</option></select></label><label>Minutes<input name="minutes" type="number" min="1" max="10080" required></label><label class="full">Reason<textarea name="reason" required minlength="3" maxlength="300" placeholder="Reason for this time adjustment"></textarea></label><button class="portal-action" type="submit">Save time adjustment</button><p class="portal-status" role="status" id="time-adjustment-status"></p></form><div class="portal-card" style="margin-top:20px"><h3>Tracked time totals</h3><div class="portal-list" id="portal-time-totals"></div></div><div class="portal-card" style="margin-top:16px"><h3>Recent adjustments</h3><div class="portal-list" id="portal-time-adjustments"></div></div><div class="portal-card" style="margin-top:16px"><h3>Recent completed shifts</h3><div class="portal-list" id="portal-shift-history"></div></div></section>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-brand"><strong>New Jersey State Roleplay</strong><p>A better roleplay experience, together.</p></div>
+    <div class="footer-links">
+      <div><b>Community</b><a href="#players">Quick-Join</a></div>
+      <div><b>Players</b><a href="#community">Apply for staff</a></div>
+      <div><b>About</b><a href="#home">Home</a><a href="#players">Your stats</a></div>
+    </div>
+  </footer>
+  <details class="music-dock" id="music-dock">
+    <summary>♫ <span>Community music</span></summary>
+    <div class="music-content">
+      <label for="music-track">Pick a track</label>
+      <select id="music-track">
+        <option value="ghetto">Ghetto Gospel — 2Pac</option>
+        <option value="now">Now or Never — Halsey</option>
+        <option value="umbrella">Umbrella — Rihanna</option>
+        <option value="callme">Call Me Maybe — Carly Rae Jepsen</option>
+        <option value="love">Love the Way You Lie — Eminem ft. Rihanna</option>
+      </select>
+      <div class="music-controls"><button id="music-play" type="button">Play</button><button id="music-pause" type="button">Pause</button></div>
+      <div class="music-frame" id="music-frame" aria-label="Official YouTube music player"><div id="nj-youtube-player"></div></div>
+      <p class="music-status" id="music-status" aria-live="polite">Choose a song, then press Play. Music is served by YouTube.</p>
+    </div>
+  </details>
+  <img class="logo-sprite-source" id="nj-logo-sprite" src="/assets/nj-logo-transparent-sheet.png" alt="" aria-hidden="true">
+  <script>
+    (function(){
+      var canvas=document.getElementById('nj-logo-animation'),source=document.getElementById('nj-logo-sprite');
+      if(!canvas||!source)return;
+      var context=canvas.getContext('2d'),frame=0,total=176,columns=16,cell=256;
+      function drawFrame(){
+        if(!source.complete||!source.naturalWidth){window.setTimeout(drawFrame,80);return;}
+        var sx=(frame%columns)*cell,sy=Math.floor(frame/columns)*cell;
+        context.clearRect(0,0,canvas.width,canvas.height);
+        context.drawImage(source,sx,sy,cell,cell,0,0,canvas.width,canvas.height);
+        if(frame<total-1){frame++;window.setTimeout(drawFrame,20);}
+      }
+      source.addEventListener('load',drawFrame,{once:true});
+      if(source.complete&&source.naturalWidth)drawFrame();
+    })();
+  </script>
+  <script>
+    (function(){
+      var tracks={ghetto:{id:'Do5MMmEygsY',title:'Ghetto Gospel — 2Pac'},now:{id:'kzQTc0-iBX8',title:'Now or Never — Halsey'},umbrella:{id:'CvBfHwUxHIk',title:'Umbrella — Rihanna'},callme:{id:'fWNaR-rxAic',title:'Call Me Maybe — Carly Rae Jepsen'},love:{id:'uelHwf8o7_U',title:'Love the Way You Lie — Eminem ft. Rihanna'}};
+      var selected='ghetto',player=null,apiLoading=false,loadedTrack=null;
+      var picker=document.getElementById('music-track'),status=document.getElementById('music-status');
+      function initPlayer(){if(player||!window.YT||!window.YT.Player)return;loadedTrack=tracks[selected].id;player=new YT.Player('nj-youtube-player',{width:'300',height:'169',videoId:loadedTrack,playerVars:{controls:1,playsinline:1,rel:0},events:{onReady:function(){status.textContent='Ready — '+tracks[selected].title;},onError:function(){status.textContent='This video cannot play here. Try another track.';}}});}
+      function loadApi(){if(window.YT&&window.YT.Player){initPlayer();return;}if(apiLoading)return;apiLoading=true;window.onYouTubeIframeAPIReady=initPlayer;var script=document.createElement('script');script.src='https://www.youtube.com/iframe_api';script.async=true;document.head.appendChild(script);}
+      document.getElementById('music-dock').addEventListener('toggle',function(){if(this.open)loadApi();});
+      picker.addEventListener('change',function(){selected=this.value;loadedTrack=null;status.textContent='Selected — '+tracks[selected].title+'. Press Play to start.';if(player&&player.cueVideoById){player.cueVideoById(tracks[selected].id);loadedTrack=tracks[selected].id;}});
+      document.getElementById('music-play').addEventListener('click',function(){if(!player){loadApi();status.textContent='Loading YouTube player…';return;}if(loadedTrack===tracks[selected].id&&player.playVideo)player.playVideo();else if(player.loadVideoById){player.loadVideoById(tracks[selected].id);loadedTrack=tracks[selected].id;}status.textContent='Playing — '+tracks[selected].title;});
+      document.getElementById('music-pause').addEventListener('click',function(){if(player&&player.pauseVideo)player.pauseVideo();status.textContent='Paused';});
+    })();
+  </script>
+  <script>
+    var portalAuthorized = false;
+    var portalData = null;
+    var portalTitles = { overview: 'Overview', 'my-shifts': 'My shifts', 'on-duty': 'On duty', infractions: 'Infractions', promotions: 'Promotions', 'manage-time': 'Manage shift time' };
+    function portalAlert(message, withSignIn) {
+      var alert = document.getElementById('portal-alert');
+      alert.replaceChildren();
+      alert.appendChild(document.createTextNode(message + ' '));
+      if (withSignIn) {
+        var link = document.createElement('a');
+        link.href = '/auth/discord';
+        link.textContent = 'Sign in with Discord';
+        alert.appendChild(link);
+      }
+      alert.hidden = false;
+    }
+    function setPortalView(view) {
+      if (!portalAuthorized) return;
+      document.querySelectorAll('[data-portal-view]').forEach(function(button) { button.classList.toggle('active', button.dataset.portalView === view); });
+      document.querySelectorAll('[data-portal-panel]').forEach(function(panel) { panel.hidden = panel.dataset.portalPanel !== view; });
+      document.getElementById('portal-crumb').textContent = portalTitles[view] || 'Overview';
+      if (view === 'manage-time') {
+        loadTimeAdjustments();
+        renderPortalHistory(document.getElementById('portal-shift-history'), portalData.shiftHistory);
+        renderPortalTotals();
+      }
+      if (view === 'my-shifts') renderPortalHistory(document.getElementById('portal-my-shift-history'), portalData.shiftHistory.filter(function(item) { return item.userId === portalData.user.id; }));
+    }
+    function renderPortalShifts(container, shifts, selfId) {
+      container.replaceChildren();
+      if (!shifts || !shifts.length) {
+        var empty = document.createElement('div'); empty.className = 'portal-empty'; empty.textContent = 'Nobody is on shift right now.'; container.appendChild(empty); return;
+      }
+      shifts.forEach(function(shift) {
+        var row = document.createElement('div'); row.className = 'portal-list-row';
+        var left = document.createElement('span'); left.textContent = shift.displayName + (shift.userId === selfId ? ' (you)' : '') + ' · ' + shift.type;
+        var right = document.createElement('span'); right.textContent = shift.status + ' · ' + shift.minutes + 'm';
+        row.append(left, right); container.appendChild(row);
+      });
+    }
+    function renderTimeAdjustments(records) {
+      var container = document.getElementById('portal-time-adjustments');
+      container.replaceChildren();
+      if (!records || !records.length) { var empty = document.createElement('div'); empty.className = 'portal-empty'; empty.textContent = 'No time adjustments recorded yet.'; container.appendChild(empty); return; }
+      records.forEach(function(item) {
+        var row = document.createElement('div'); row.className = 'portal-list-row';
+        var left = document.createElement('span'); left.textContent = (item.action === 'add' ? 'Added ' : 'Removed ') + item.minutes + 'm · ' + item.targetName;
+        var right = document.createElement('span'); right.textContent = 'by ' + item.actorName;
+        row.append(left, right);
+        var reason = document.createElement('div'); reason.className = 'portal-empty'; reason.textContent = item.reason;
+        container.append(row, reason);
+      });
+    }
+    function renderPortalHistory(container, records) {
+      container.replaceChildren();
+      if (!records || !records.length) { var empty = document.createElement('div'); empty.className = 'portal-empty'; empty.textContent = 'No completed shift records yet.'; container.appendChild(empty); return; }
+      records.forEach(function(item) {
+        var row = document.createElement('div'); row.className = 'portal-list-row';
+        var who = item.displayName || ('Discord user ' + item.userId);
+        var left = document.createElement('span'); left.textContent = who + ' · ' + item.type + ' · ' + item.minutes + 'm';
+        var right = document.createElement('span'); right.textContent = new Date(Number(item.endedAt)).toLocaleDateString();
+        row.append(left, right); container.appendChild(row);
+      });
+    }
+    function renderPortalTotals() {
+      var container = document.getElementById('portal-time-totals'); container.replaceChildren();
+      var totals = portalData.timeTotals || [];
+      if (!totals.length) { var empty = document.createElement('div'); empty.className = 'portal-empty'; empty.textContent = 'No tracked shift time yet.'; container.appendChild(empty); return; }
+      totals.sort(function(a, b) { return b.minutes - a.minutes; }).forEach(function(item) {
+        var row = document.createElement('div'); row.className = 'portal-list-row';
+        var left = document.createElement('span'); left.textContent = item.displayName + ' · ' + item.userId;
+        var right = document.createElement('span'); right.textContent = Math.floor(item.minutes / 60) + 'h ' + (item.minutes % 60) + 'm';
+        row.append(left, right); container.appendChild(row);
+      });
+    }
+    async function loadTimeAdjustments() {
+      if (!portalAuthorized) return;
+      try {
+        var response = await fetch('/api/staff/time-adjustments', { credentials: 'same-origin' });
+        var result = await response.json();
+        if (response.ok) renderTimeAdjustments(result.timeAdjustments);
+        else document.getElementById('time-adjustment-status').textContent = result.error || 'Could not load shift adjustments.';
+      } catch (error) { document.getElementById('time-adjustment-status').textContent = 'Could not load shift adjustments.'; }
+    }
+    async function openStaffPortal(event) {
+      if (event) event.preventDefault();
+      document.getElementById('home').hidden = true;
+      document.querySelector('.content').hidden = true;
+      document.querySelector('footer').hidden = true;
+      document.getElementById('support').hidden = true;
+      document.getElementById('ban-appeal').hidden = true;
+      var portal = document.getElementById('staff-portal'); portal.hidden = false;
+      document.getElementById('portal-alert').hidden = true;
+      document.querySelectorAll('[data-portal-panel]').forEach(function(panel) { panel.hidden = true; });
+      portalAuthorized = false;
+      try {
+        var response = await fetch('/api/staff/overview', { credentials: 'same-origin', headers: { 'Accept': 'application/json' } });
+        var result = await response.json();
+        if (!response.ok) { portalAlert(result.error || 'You do not have access to the staff portal.', response.status === 401); return; }
+        portalData = result; portalAuthorized = true;
+        var name = result.user.global_name || result.user.username;
+        document.getElementById('portal-username').textContent = name;
+        document.getElementById('portal-avatar').textContent = name.slice(0, 1).toUpperCase();
+        var access = result.isManagement ? 'Management' : result.isFoundership ? 'Foundership' : 'ODC';
+        document.getElementById('portal-access-level').textContent = access;
+        document.getElementById('portal-role-chip').textContent = 'Access: ODC' + (result.isFoundership ? ' · Foundership' : '') + (result.isManagement ? ' · Management' : '');
+        document.getElementById('manage-time-nav').hidden = !result.canManageTime;
+        document.getElementById('portal-time-access').textContent = result.canManageTime ? 'Shift time management enabled' : 'Foundership or Management role required for time edits';
+        document.getElementById('portal-on-duty-count').textContent = String(result.onDuty.length);
+        var timeTotal = (result.timeTotals.find(function(item) { return item.userId === result.user.id; }) || { minutes: 0 }).minutes;
+        document.getElementById('portal-my-shift').textContent = Math.floor(timeTotal / 60) + 'h ' + (timeTotal % 60) + 'm';
+        var ownShift = result.onDuty.find(function(shift) { return shift.userId === result.user.id; });
+        renderPortalShifts(document.getElementById('portal-overview-shifts'), result.onDuty, result.user.id);
+        renderPortalShifts(document.getElementById('portal-all-shifts'), result.onDuty, result.user.id);
+        var details = document.getElementById('portal-my-shift-detail'); details.replaceChildren();
+        if (ownShift) {
+          var ownRow = document.createElement('div'); ownRow.className = 'portal-list-row'; ownRow.textContent = ownShift.type + ' · ' + ownShift.status + ' · ' + ownShift.minutes + ' active minutes'; details.appendChild(ownRow);
+        } else { var off = document.createElement('div'); off.className = 'portal-empty'; off.textContent = 'You are not currently on shift. Start or manage your shift with /shift in Discord.'; details.appendChild(off); }
+        setPortalView('overview');
+        renderDrafts('infraction'); renderDrafts('promotion');
+      } catch (error) { portalAlert('Could not connect to the staff portal. Make sure the website server is running.'); }
+      portal.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    document.querySelectorAll('[data-portal-view]').forEach(function(button) { button.addEventListener('click', function() { setPortalView(button.dataset.portalView); }); });
+    document.querySelectorAll('[data-open-view]').forEach(function(button) { button.addEventListener('click', function() { setPortalView(button.dataset.openView); }); });
+    document.getElementById('portal-home').addEventListener('click', function() {
+      document.getElementById('staff-portal').hidden = true;
+      document.getElementById('support').hidden = true;
+      document.getElementById('ban-appeal').hidden = true;
+      document.getElementById('home').hidden = false;
+      document.querySelector('.content').hidden = false;
+      document.querySelector('footer').hidden = false;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    function renderDrafts(kind) {
+      var drafts = [];
+      try { drafts = JSON.parse(sessionStorage.getItem('staff-portal-' + kind) || '[]'); } catch (error) {}
+      var container = document.getElementById(kind + '-drafts'); container.replaceChildren();
+      drafts.slice().reverse().forEach(function(draft) {
+        var row = document.createElement('div'); row.className = 'portal-draft';
+        row.textContent = kind + ' draft · ' + draft.target + (draft.role ? ' · ' + draft.role : '') + ' · ' + draft.type + ' · ' + draft.reason;
+        container.appendChild(row);
+      });
+    }
+    document.querySelectorAll('[data-draft-form]').forEach(function(form) {
+      form.addEventListener('submit', function(event) {
+        event.preventDefault();
+        var kind = form.dataset.draftForm;
+        var values = Object.fromEntries(new FormData(form).entries());
+        var drafts = [];
+        try { drafts = JSON.parse(sessionStorage.getItem('staff-portal-' + kind) || '[]'); } catch (error) {}
+        drafts.push(values);
+        sessionStorage.setItem('staff-portal-' + kind, JSON.stringify(drafts));
+        form.querySelector('.portal-status').textContent = 'Draft saved in this browser. Nothing was sent to Discord.';
+        form.reset(); renderDrafts(kind);
+      });
+    });
+    document.getElementById('time-adjustment-form').addEventListener('submit', async function(event) {
+      event.preventDefault();
+      var form = event.currentTarget;
+      var status = document.getElementById('time-adjustment-status');
+      status.textContent = 'Saving adjustment…';
+      var input = Object.fromEntries(new FormData(form).entries()); input.minutes = Number(input.minutes);
+      try {
+        var response = await fetch('/api/staff/time-adjustments', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(input) });
+        var result = await response.json();
+        if (!response.ok) { status.textContent = result.error || 'Could not save adjustment.'; return; }
+        var total = portalData.timeTotals.find(function(item) { return item.userId === input.targetUserId; });
+        if (!total) { total = { userId: input.targetUserId, displayName: result.adjustment.targetName, minutes: 0 }; portalData.timeTotals.push(total); }
+        total.minutes += input.action === 'add' ? input.minutes : -input.minutes;
+        renderPortalTotals();
+        status.textContent = 'Time adjustment saved to the staff portal ledger.'; form.reset(); loadTimeAdjustments();
+      } catch (error) { status.textContent = 'Could not save adjustment.'; }
+    });
+    document.querySelector('.support-trigger').addEventListener('click', async function(event) {
+      event.preventDefault();
+      var support = document.getElementById('support');
+      var signin = document.getElementById('support-signin');
+      var tickets = document.getElementById('ticket-area');
+      document.getElementById('home').hidden = true;
+      document.querySelector('.content').hidden = true;
+      document.querySelector('footer').hidden = true;
+      document.getElementById('ban-appeal').hidden = true;
+      document.getElementById('staff-portal').hidden = true;
+      support.hidden = false;
+      signin.hidden = false;
+      tickets.hidden = true;
+      try {
+        var response = await fetch('/api/auth/session', { credentials: 'same-origin', headers: { 'Accept': 'application/json' } });
+        var session = response.ok ? await response.json() : null;
+        if (session && (session.authenticated === true || session.user)) {
+          signin.hidden = true;
+          tickets.hidden = false;
+        }
+      } catch (error) {
+        // Fail closed: tickets stay hidden if the session cannot be verified.
+      }
+      support.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+    document.getElementById('my-tickets').addEventListener('click', function() {
+      document.getElementById('ticket-history').classList.toggle('visible');
+    });
+    document.getElementById('support-form').addEventListener('submit', function(event) {
+      event.preventDefault();
+      var files = document.getElementById('ticket-files').files;
+      if (files.length > 5) {
+        document.getElementById('ticket-status').textContent = 'Please choose no more than 5 attachments.';
+        return;
+      }
+      document.getElementById('ticket-status').textContent = 'This support form is a preview and is not connected to a ticket service yet.';
+    });
+    document.querySelectorAll('.appeal-trigger').forEach(function(trigger) {
+      trigger.addEventListener('click', function(event) {
+        event.preventDefault();
+        var formSection = document.getElementById('ban-appeal');
+        formSection.hidden = false;
+        formSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+    document.getElementById('appeal-form').addEventListener('submit', function(event) {
+      event.preventDefault();
+      document.getElementById('appeal-status').textContent = 'This form is a preview and is not connected to an appeal submission service yet.';
+    });
+  </script>
+  <script>
+    if (location.protocol === 'file:') {
+      document.querySelectorAll('a[href^="/"], img[src^="/"]').forEach(function(element) {
+        var attribute = element.tagName === 'IMG' ? 'src' : 'href';
+        element.setAttribute(attribute, 'http://localhost:3000' + element.getAttribute(attribute));
+      });
+    }
+  </script>
+</body>
+</html>
+
